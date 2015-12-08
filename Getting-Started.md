@@ -71,7 +71,7 @@ courses from the repository in the following order:
 2. Exploratory Data Analysis
 3. Statistical Inference
 4. Regression Models
-5. Getting and Cleaning_Data
+5. Getting and Cleaning Data
 
 ## Help
 
