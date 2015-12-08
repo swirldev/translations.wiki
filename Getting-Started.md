@@ -64,7 +64,14 @@ and send a pull request with a link to your newly tranlsated course in the
 
 If you would like translate a course but you don't know how to use Git and 
 GitHub then follow steps 1, 2, and 3 above (ignoring the Git parts) and then
-send us an email at info@swirlstats.com.
+send us an email at info@swirlstats.com. We recommend translating the
+courses from the repository in the following order:
+
+1. R Programming
+2. Exploratory Data Analysis
+3. Statistical Inference
+4. Regression Models
+5. Getting and Cleaning_Data
 
 ## Help
 
