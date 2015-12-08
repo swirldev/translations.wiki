@@ -7,8 +7,8 @@ of this page is to help you get started translating.
 
 The swirl content that needs to be translated falls into two main categories:
 
-1. Menus
-2. Courses
+1. [Menus](https://github.com/swirldev/translations/wiki/Getting-Started#menus)
+2. [Courses](https://github.com/swirldev/translations/wiki/Getting-Started#courses)
 
 ### Menus
 
